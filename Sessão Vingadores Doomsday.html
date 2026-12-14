@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sessão Vingadores Doomsday</title>
+<meta name="claude:search" content="Página de fã com contagem regressiva para uma sessão de cinema de Vingadores: Doomsday (Vingadores: Doutor Destino), em tema verde e aço. O relógio aparece projetado numa tela de cinema ilustrada, acima de poltronas de veludo verde. Traz a maratona dos 15 filmes e séries da lista oficial com sinopse e resumo completo ao tocar, um ingresso editável, a semana de estreia, ficha técnica, elenco e um checklist anti-spoiler.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Barlow+Condensed:wght@700;800&display=swap">
+<style>
+/* Tema Destino: verde-floresta profundo como campo dominante, aço escovado como apoio, brilho esmeralda como acento. Paleta noturna fixa nos dois temas. */
+:root{color-scheme:dark;--bg:#07140f;--bg2:#0c2018;--plate:#123126;--velvet:#1d5e3f;--velvet-d:#0b2a1c;--em:#46e08f;--steel:#9eaaa6;--ink:#eef4f0;--mute:#a7b8b1;--line:#22433a;--paper:#e3e9e5;--pink:#0b1f16;--disp:'Big Shoulders Display','Big Shoulders','Barlow Condensed',Impact,'Arial Narrow',sans-serif}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);font-weight:800;line-height:1.05;margin:0;letter-spacing:.01em}
+h2{font-size:clamp(32px,5vw,50px);max-width:24ch}
+h3{font-size:clamp(24px,3vw,30px)}
+p{margin:0}
+a{color:var(--em)}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lede{color:var(--mute);max-width:62ch;margin-top:14px}
+.note{color:var(--mute);font-size:13px;margin-top:14px}
+button{font:700 16px/1 Archivo,sans-serif;min-height:44px;padding:0 20px;border-radius:999px;border:2px solid var(--em);background:transparent;color:var(--em);cursor:pointer}
+button:hover,button[aria-pressed=true]{background:var(--em);color:var(--bg)}
+:focus-visible{outline:3px solid var(--em);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:0}
+.brand{font:800 22px/1 var(--disp);color:var(--ink);text-decoration:none}
+.nav{display:flex;gap:4px;overflow-x:auto;margin:0 -8px}
+.nav a{flex:none;color:var(--mute);text-decoration:none;padding:12px 8px;font-size:15px}
+.nav a:hover{color:var(--ink)}
+</style>
+<header class="top band">
+  <a class="brand" href="#topo">Doomsday, minha sessão</a>
+  <nav class="nav" aria-label="Seções">
+    <a href="#semana">Semana</a><a href="#maratona">Maratona</a><a href="#ingresso">Ingresso</a><a href="#filme">Filme</a><a href="#elenco">Elenco</a><a href="#antes">Antes de ir</a>
+  </nav>
+</header>
+
+<style>
+.hero{padding-top:28px}
+.hero h1{font-size:clamp(40px,6.5vw,52px);font-weight:900}
+.hero .lede{margin-top:10px}
+.theater{position:relative;margin-top:26px;height:clamp(420px,64vh,660px);border-radius:8px;overflow:hidden;background:radial-gradient(120% 75% at 50% 25%,#15291f 0,#0a1712 58%,#040a07 100%)}
+.theater::before,.theater::after{content:"";position:absolute;top:0;bottom:0;width:7%;z-index:4;background:linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,0)),repeating-linear-gradient(90deg,#08241a 0,#155039 9px,#24774f 12px,#08241a 22px)}
+.theater::before{left:0}
+.theater::after{right:0;transform:scaleX(-1)}
+.valance{position:absolute;left:0;right:0;top:0;height:5%;min-height:20px;z-index:5;background:radial-gradient(circle,#c3cecb 0 2px,#4a5452 2.6px,transparent 3.6px) 18px 50%/40px 100% repeat-x,linear-gradient(180deg,#6f7b78,#323b39 55%,#1b2220);box-shadow:0 6px 18px rgba(0,0,0,.6)}
+.beam{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(70,224,143,.09),rgba(70,224,143,.015));clip-path:polygon(0 0,100% 0,89% 62%,11% 62%)}
+.screen{position:absolute;left:12%;right:12%;top:8%;height:49%;z-index:2;border-radius:4px;background:radial-gradient(90% 130% at 50% 0,#1f5640 0,#0c241a 52%,#050f0a 100%);box-shadow:0 0 0 4px #030705,0 0 0 5px #3c4a46,0 24px 140px 18px rgba(70,224,143,.22);display:grid;place-content:center;justify-items:center;text-align:center;padding:14px}
+.cap{color:#9fe8c1;font-size:clamp(14px,1.6vw,17px);font-weight:500}
+.clock{display:grid;grid-template-columns:repeat(4,auto);gap:clamp(10px,3.4vw,44px);margin:clamp(6px,1.4vw,16px) 0}
+.clock b{display:block;font:900 clamp(46px,9.5vw,124px)/.9 var(--disp);color:#f0fff6;text-shadow:0 0 26px rgba(70,224,143,.6);font-variant-numeric:tabular-nums;min-width:1.9ch}
+.clock span{display:block;color:#9fe8c1;font-size:14px;margin-top:6px}
+.when{color:#d4eadf;font-size:clamp(14px,1.5vw,16px)}
+.done-msg{font:900 clamp(34px,6vw,72px)/1 var(--disp);color:#f0fff6;text-shadow:0 0 26px rgba(70,224,143,.6);max-width:16ch}
+.seats{position:absolute;left:0;right:0;bottom:0;width:100%;height:40%;z-index:3;display:block}
+@media(max-width:600px){.screen{left:9%;right:9%;top:8%;height:50%}.theater::before,.theater::after{width:9%}}
+</style>
+<section class="hero band" id="topo">
+  <div class="wrap">
+    <h1>Vingadores: Doomsday</h1>
+    <p class="lede">Contagem regressiva para a minha sessão de sábado, 19 de dezembro, às 22:30. No Brasil, o filme se chama Vingadores: Doutor Destino.</p>
+    <div class="theater" role="img" aria-label="Sala de cinema escura, com cortinas e poltronas verdes, e a contagem regressiva projetada na tela">
+      <div class="beam"></div>
+      <div class="valance"></div>
+      <div class="screen" id="screen">
+        <p class="cap" id="cap">Faltam para a minha sessão</p>
+        <div class="clock" id="clock">
+          <div><b id="cd">--</b><span>dias</span></div>
+          <div><b id="ch">--</b><span>horas</span></div>
+          <div><b id="cm">--</b><span>minutos</span></div>
+          <div><b id="cs">--</b><span>segundos</span></div>
+        </div>
+        <p class="when" id="when">Sábado, 19/12/2026, 22:30, horário de Brasília</p>
+      </div>
+      <svg class="seats" viewBox="0 0 1200 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <path id="seat" d="M10 200V36Q10 10 36 10H60Q86 10 86 36V200Z"/>
+          <path id="rim" d="M15 34Q15 15 36 15H60Q81 15 81 34" fill="none" stroke-width="4" stroke-linecap="round"/>
+          <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8a5c"/><stop offset=".55" stop-color="#0f3322"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5e3f"/><stop offset=".5" stop-color="#072016"/></linearGradient>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3a26"/><stop offset=".45" stop-color="#030c08"/></linearGradient>
+          <pattern id="r3" viewBox="0 0 96 200" width="54" height="112" x="0" y="12" patternUnits="userSpaceOnUse"><use href="#seat" fill="url(#g3)"/><use href="#rim" stroke="#c4f5d9" stroke-opacity=".5"/></pattern>
+          <pattern id="r2" viewBox="0 0 96 200" width="80" height="167" x="-30" y="78" patternUnits="userSpaceOnUse"><use href="#seat" fill="url(#g2)"/><use href="#rim" stroke="#c4f5d9" stroke-opacity=".32"/></pattern>
+          <pattern id="r1" viewBox="0 0 96 200" width="122" height="254" x="-50" y="150" patternUnits="userSpaceOnUse"><use href="#seat" fill="url(#g1)"/><use href="#rim" stroke="#c4f5d9" stroke-opacity=".18"/></pattern>
+        </defs>
+        <rect x="0" y="12" width="1200" height="228" fill="url(#r3)"/>
+        <rect x="0" y="78" width="1200" height="162" fill="url(#r2)"/>
+        <rect x="0" y="150" width="1200" height="90" fill="url(#r1)"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.steps li{position:relative;padding-top:34px}
+.steps li::before{content:"";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid #35594a}
+.steps time{display:block;color:var(--mute);font-size:14px}
+.steps b{display:block;font:800 24px/1.1 var(--disp);margin:4px 0 6px}
+.steps span{color:var(--mute);font-size:15px}
+.steps li.done::before{background:#35594a;border-color:#35594a}
+.steps li.done b,.steps li.done time{color:#7f948b}
+.steps li.next::before{background:var(--em);border-color:var(--em);box-shadow:0 0 0 6px rgba(70,224,143,.18)}
+.steps li.me b{color:var(--em)}
+.steps li.me{background:linear-gradient(180deg,rgba(70,224,143,.08),transparent);border-radius:6px;padding-inline:10px;margin-inline:-10px}
+.steps li.me::before{left:10px}
+@media(max-width:820px){.steps{grid-template-columns:1fr;gap:22px}.steps::before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}.steps li{padding:0 0 0 38px}.steps li.me{padding:10px 10px 10px 38px;margin:0}.steps li.me::before{left:0;top:10px}}
+</style>
+<section class="band" id="semana">
+  <div class="wrap">
+    <h2>A estreia sai três dias antes da minha sessão</h2>
+    <p class="lede">O filme chega ao Brasil na quarta à meia-noite, dois dias antes dos Estados Unidos. A minha vez é no sábado à noite.</p>
+    <ol class="steps" id="steps">
+      <li data-t="2026-12-16T00:01:00-03:00"><time>Qua, 16 dez, 0h01</time><b>Estreia no Brasil</b><span>Sessões da meia-noite em salas selecionadas.</span></li>
+      <li data-t="2026-12-18T00:00:00-03:00"><time>Sex, 18 dez</time><b>Estreia nos EUA</b><span>Mesmo dia de Duna: Parte Três por lá.</span></li>
+      <li data-t="2026-12-19T22:30:00-03:00" class="me"><time>Sáb, 19 dez, 22:30</time><b>Minha sessão</b><span>Já está na agenda.</span></li>
+      <li data-t="2026-12-20T01:30:00-03:00"><time>Dom, 20 dez, perto de 1h30</time><b>Fim do filme</b><span>2h45 de filme, mais os trailers.</span></li>
+      <li data-t="2027-12-17T00:00:00-03:00"><time>Sex, 17 dez 2027</time><b>Guerras Secretas</b><span>A continuação, que fecha a Saga do Multiverso.</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+#maratona{background:var(--bg2)}
+.prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:28px;border-radius:10px;overflow:hidden;background:var(--line)}
+.prog div{background:var(--plate);padding:16px 18px}
+.prog b{display:block;font:900 clamp(32px,4.4vw,48px)/1 var(--disp);color:var(--em);font-variant-numeric:tabular-nums}
+.prog span{color:var(--mute);font-size:14px}
+.tip{margin-top:12px;color:var(--mute)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,158px),1fr));gap:22px 18px;margin-top:22px}
+.cv{display:flex;flex-direction:column;gap:8px}
+.cv[hidden]{display:none}
+.cover{position:relative;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:2/3;width:100%;padding:12px;border-radius:8px;border:0;color:var(--ink);text-align:start;cursor:pointer;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(158,170,166,.35),0 14px 30px rgba(0,0,0,.45);transition:transform .15s}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,12,8,.25),rgba(4,12,8,0) 30%,rgba(4,12,8,.92) 75%);z-index:0}
+.cover > *{position:relative;z-index:1}
+.cover:hover{transform:translateY(-3px);background-color:transparent}
+.ctop{display:flex;justify-content:space-between;gap:6px;font-size:13px;color:#d4eadf}
+.pri{background:var(--em);color:var(--pink);font-weight:700;border-radius:999px;padding:2px 8px;font-size:13px}
+.ct{font:800 clamp(21px,2vw,25px)/1 var(--disp);text-wrap:balance}
+.cyr{display:block;font:500 13px Archivo,sans-serif;color:var(--steel);margin-top:6px}
+.cbar{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cbar span{color:var(--mute);font-size:14px}
+.cbar button{min-height:44px;padding:0 14px;font-size:14px}
+.cv.seen .cover{filter:grayscale(.7) brightness(.7)}
+.seenmark{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%) rotate(-8deg);z-index:2;border:3px solid var(--em);color:var(--em);font:900 24px/1 var(--disp);padding:6px 12px;border-radius:6px;background:rgba(4,12,8,.6)}
+@media(max-width:600px){.prog{grid-template-columns:1fr}.prog div{display:flex;align-items:baseline;gap:12px}}
+</style>
+<section class="band" id="maratona">
+  <div class="wrap">
+    <h2>Cerca de 42 horas: os 15 títulos que a Marvel indica antes do filme</h2>
+    <p class="lede">A lista oficial saiu no Disney+ e vem em ordem de lançamento: 14 filmes e a série Loki. Toque num título para ler a sinopse sem spoilers e, se quiser, o resumo completo da história.</p>
+    <div class="prog">
+      <div><b id="m-seen">0 de 15</b><span>assistidos</span></div>
+      <div><b id="m-left">41h14</b><span>de maratona pela frente</span></div>
+      <div><b id="m-rate">--</b><span>por dia para terminar até sábado, 22:30</span></div>
+    </div>
+    <p class="tip" id="m-tip">Se não der para ver tudo, comece pelos sete marcados como prioridade.</p>
+    <div class="filters" role="group" aria-label="Filtrar títulos">
+      <button type="button" id="f-all" aria-pressed="true">Todos os 15</button>
+      <button type="button" id="f-pri" aria-pressed="false">Só prioridade</button>
+      <button type="button" id="f-open" aria-pressed="false">Ainda não vi</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="note">Durações aproximadas, nas versões de cinema; Loki soma as duas temporadas. A prioridade segue os títulos mais citados pelos guias como ligação direta com Doomsday.</p>
+  </div>
+</section>
+
+<style>
+dialog{width:min(760px,calc(100% - 24px));max-height:calc(100% - 24px);padding:0;border:1px solid #3c4a46;border-radius:12px;background:var(--bg2);color:var(--ink);overflow:auto}
+dialog::backdrop{background:rgba(2,8,5,.78)}
+.dh{position:relative;padding:22px 22px 20px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end}
+.dh::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,12,8,.1),rgba(12,32,24,.96))}
+.dh > *{position:relative;z-index:1}
+.dh h3{font-size:clamp(30px,4.6vw,42px)}
+.dmeta{color:#d4eadf;font-size:15px;margin-top:6px}
+.dx{position:absolute;top:12px;right:12px;z-index:2;background:rgba(4,12,8,.6)}
+.db{padding:6px 22px 22px}
+.db h4{font:800 22px/1.1 var(--disp);color:var(--em);margin:18px 0 6px}
+.db p{max-width:64ch}
+.db p + p{margin-top:12px}
+details{margin-top:20px;border-top:1px solid var(--line);padding-top:6px}
+summary{display:flex;align-items:center;min-height:44px;cursor:pointer;font-weight:700;color:var(--em);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";display:inline-grid;place-content:center;width:26px;height:26px;margin-right:10px;border:2px solid var(--em);border-radius:50%;font-weight:700}
+details[open] summary::before{content:"–"}
+.warn{color:var(--mute);font-size:14px;margin:4px 0 12px}
+.dnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;padding:0 22px 22px}
+.dnav div{display:flex;gap:10px}
+</style>
+<dialog id="dlg" aria-labelledby="d-t">
+  <div class="dh" id="d-h">
+    <button type="button" class="dx" id="d-x">Fechar</button>
+    <h3 id="d-t"></h3>
+    <p class="dmeta" id="d-m"></p>
+  </div>
+  <div class="db">
+    <h4>Por que ver antes de Doomsday</h4>
+    <p id="d-w"></p>
+    <h4>Sinopse</h4>
+    <p id="d-s"></p>
+    <details id="d-d">
+      <summary>Ver o resumo completo da história</summary>
+      <p class="warn">Contém spoilers do começo ao fim, inclusive das cenas pós-créditos.</p>
+      <div id="d-f"></div>
+    </details>
+  </div>
+  <div class="dnav">
+    <button type="button" id="d-seen" aria-pressed="false">Já vi</button>
+    <div><button type="button" id="d-prev">Anterior</button><button type="button" id="d-next">Próximo</button></div>
+  </div>
+</dialog>
+
+<style>
+#ingresso{background:var(--bg)}
+.tix{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:32px}
+.ticket{display:grid;grid-template-columns:minmax(0,1fr) 132px;background:var(--paper);color:var(--pink);border-radius:12px;box-shadow:0 24px 50px rgba(0,0,0,.5);overflow:hidden}
+.tmain{padding:0 0 22px}
+.thead{background:var(--velvet);color:#eef8f2;padding:18px 22px 16px}
+.tfilm{font:800 clamp(28px,3.6vw,38px)/1 var(--disp)}
+.torig{font-size:14px;opacity:.85;margin-top:4px}
+.tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 22px 0}
+.tgrid dt,.tf label{font-size:13px;color:#4f665c}
+.tgrid dd{margin:2px 0 0;font:800 24px/1.1 var(--disp)}
+.tf{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:12px;margin:18px 22px 0}
+.tf input{width:100%;min-height:44px;font:500 16px Archivo,sans-serif;color:var(--pink);background:transparent;border:0;border-bottom:2px dotted rgba(11,31,22,.4);padding:4px 0}
+.tf input::placeholder{color:#7d918a}
+.tf input:focus-visible{outline:2px solid var(--velvet);outline-offset:2px}
+.tstub{position:relative;border-left:2px dashed rgba(11,31,22,.35);display:grid;place-content:center;justify-items:center;text-align:center;gap:6px;padding:16px 8px}
+.tstub::before,.tstub::after{content:"";position:absolute;left:-13px;width:24px;height:24px;border-radius:50%;background:var(--bg)}
+.tstub::before{top:-12px}.tstub::after{bottom:-12px}
+.tstub small{font-size:13px;color:#4f665c}
+.tstub b{font:900 44px/1 var(--disp);color:var(--velvet)}
+.side h3{margin-bottom:10px}
+.side p{color:var(--mute)}
+.invite{margin-top:14px;padding:14px 16px;border-radius:8px;background:var(--plate);color:var(--ink);font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+.status{color:var(--em);font-size:14px}
+@media(max-width:900px){.tix{grid-template-columns:1fr}}
+@media(max-width:600px){.ticket{grid-template-columns:1fr}.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.tf{grid-template-columns:repeat(3,minmax(0,1fr))}.tf div:first-child{grid-column:1/-1}.tstub{border-left:0;border-top:2px dashed rgba(11,31,22,.35);grid-auto-flow:column;gap:16px;align-items:center}.tstub::before,.tstub::after{top:-13px;bottom:auto}.tstub::before{left:-12px}.tstub::after{left:auto;right:-12px}}
+</style>
+<section class="band" id="ingresso">
+  <div class="wrap">
+    <h2>Sábado, 22:30: o ingresso só precisa de sala e poltrona</h2>
+    <div class="tix">
+      <div class="ticket">
+        <div class="tmain">
+          <div class="thead"><p class="tfilm">Vingadores: Doutor Destino</p><p class="torig">Avengers: Doomsday</p></div>
+          <dl class="tgrid">
+            <div><dt>Data</dt><dd>Sáb, 19/12</dd></div>
+            <div><dt>Início</dt><dd>22:30</dd></div>
+            <div><dt>Duração</dt><dd>2h45</dd></div>
+            <div><dt>Saída prevista</dt><dd>1h30</dd></div>
+          </dl>
+          <div class="tf">
+            <div><label for="f-cine">Cinema</label><input id="f-cine" placeholder="Nome do cinema" autocomplete="off"></div>
+            <div><label for="f-sala">Sala</label><input id="f-sala" placeholder="Nº" autocomplete="off"></div>
+            <div><label for="f-seat">Poltrona</label><input id="f-seat" placeholder="Fila e nº" autocomplete="off"></div>
+            <div><label for="f-fmt">Formato</label><input id="f-fmt" placeholder="IMAX, 3D…" autocomplete="off"></div>
+          </div>
+        </div>
+        <div class="tstub"><small>Admite 1</small><b>22:30</b><small>19 dez 2026</small></div>
+      </div>
+      <div class="side">
+        <h3>A sessão vai além da meia-noite</h3>
+        <p>Na agenda, o evento termina às 23:59. Com 2h45 de filme e uns 20 minutos de trailers, a saída deve ficar perto de 1h30 de domingo. Vale combinar a volta pra casa com isso em mente.</p>
+        <p class="invite" id="invite">Bora ver Vingadores: Doutor Destino? Minha sessão é sábado, 19/12, às 22:30.</p>
+        <div class="row"><button type="button" id="copy-inv">Copiar convite</button><span class="status" id="st-inv" role="status"></span></div>
+        <p class="note">O que você preenche no ingresso e na maratona fica salvo só neste navegador.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#filme{background:var(--bg2)}
+.film{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin:0}
+.facts dt{color:var(--mute);font-size:14px}
+.facts dd{margin:2px 0 0;font-weight:700}
+.syn{font-size:17px;max-width:62ch}
+.syn + .syn{margin-top:14px}
+.bars{margin-top:18px;display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.4em;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:22px;border-radius:3px;background:linear-gradient(180deg,#56625f,#343e3b)}
+.bar.hl i{background:var(--em)}
+.bar.hl{color:var(--em);font-weight:700}
+.bar em{font-style:normal;text-align:end;font-variant-numeric:tabular-nums}
+@media(max-width:820px){.film{grid-template-columns:1fr}}
+@media(max-width:480px){.bar{grid-template-columns:minmax(0,1fr) 3.4em}.bar i{grid-column:1/-1;grid-row:2}.facts{grid-template-columns:1fr}}
+</style>
+<section class="band" id="filme">
+  <div class="wrap">
+    <h2>O quinto filme dos Vingadores, sete anos depois de Ultimato</h2>
+    <div class="film">
+      <div>
+        <p class="syn">Heróis de três universos se encontram na mesma história: os Vingadores, o Quarteto Fantástico e os X-Men, com os Thunderbolts de reforço. Do outro lado está Victor Von Doom, vivido por Robert Downey Jr.</p>
+        <p class="syn">É o começo do fim da Saga do Multiverso, que se encerra em Vingadores: Guerras Secretas, um ano depois.</p>
+        <h3 style="margin-top:32px">2h45: o segundo filme mais longo da Marvel</h3>
+        <div class="bars">
+          <div class="bar"><span>Ultimato (2019)</span><i style="width:100%"></i><em>3h01</em></div>
+          <div class="bar hl"><span>Doomsday (2026)</span><i style="width:91.2%"></i><em>2h45</em></div>
+          <div class="bar"><span>Wakanda para Sempre</span><i style="width:89%"></i><em>2h41</em></div>
+          <div class="bar"><span>Guerra Infinita (2018)</span><i style="width:82.3%"></i><em>2h29</em></div>
+          <div class="bar"><span>Os Vingadores (2012)</span><i style="width:79%"></i><em>2h23</em></div>
+        </div>
+        <p class="note">Duração de Doomsday anunciada pela Marvel junto com a pré-venda; as outras são as versões de cinema.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Título no Brasil</dt><dd>Vingadores: Doutor Destino</dd></div>
+        <div><dt>Título original</dt><dd>Avengers: Doomsday</dd></div>
+        <div><dt>Direção</dt><dd>Anthony Russo e Joe Russo</dd></div>
+        <div><dt>Roteiro</dt><dd>Stephen McFeely e Michael Waldron</dd></div>
+        <div><dt>Produção</dt><dd>Kevin Feige, Marvel Studios</dd></div>
+        <div><dt>Trilha sonora</dt><dd>Alan Silvestri</dd></div>
+        <div><dt>Duração</dt><dd>165 minutos</dd></div>
+        <div><dt>Distribuição</dt><dd>Disney</dd></div>
+        <div><dt>Estreia no Brasil</dt><dd>Quarta, 16/12/2026</dd></div>
+        <div><dt>Estreia nos EUA</dt><dd>Sexta, 18/12/2026</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<style>
+#elenco{background:var(--bg)}
+.villain{margin-top:26px;padding:clamp(20px,3vw,32px);border-radius:10px;background:linear-gradient(135deg,#1d5e3f,#0c2018 70%);box-shadow:inset 0 0 0 1px rgba(158,170,166,.3);display:flex;flex-wrap:wrap;gap:6px 20px;align-items:baseline}
+.villain b{font:900 clamp(34px,5vw,52px)/1 var(--disp)}
+.villain span{color:#c7d6cf;font-size:17px}
+.teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 36px;margin-top:32px}
+.teams ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.teams li b{display:block;font-weight:700}
+.teams li span{color:var(--mute);font-size:15px}
+.teams h3{color:var(--em)}
+</style>
+<section class="band" id="elenco">
+  <div class="wrap">
+    <h2>Robert Downey Jr. está de volta, agora do lado do vilão</h2>
+    <div class="villain"><b>Robert Downey Jr.</b><span>como Victor Von Doom, o Doutor Destino</span></div>
+    <div class="teams">
+      <div><h3>Vingadores e aliados</h3><ul>
+        <li><b>Chris Evans</b><span>Steve Rogers</span></li>
+        <li><b>Chris Hemsworth</b><span>Thor</span></li>
+        <li><b>Anthony Mackie</b><span>Sam Wilson, o Capitão América</span></li>
+        <li><b>Paul Rudd</b><span>Scott Lang, o Homem-Formiga</span></li>
+        <li><b>Danny Ramirez</b><span>Joaquin Torres, o Falcão</span></li>
+        <li><b>Tom Hiddleston</b><span>Loki</span></li>
+        <li><b>Simu Liu</b><span>Shang-Chi</span></li>
+      </ul></div>
+      <div><h3>Quarteto Fantástico</h3><ul>
+        <li><b>Pedro Pascal</b><span>Reed Richards, o Senhor Fantástico</span></li>
+        <li><b>Vanessa Kirby</b><span>Sue Storm, a Mulher Invisível</span></li>
+        <li><b>Joseph Quinn</b><span>Johnny Storm, o Tocha Humana</span></li>
+        <li><b>Ebon Moss-Bachrach</b><span>Ben Grimm, o Coisa</span></li>
+      </ul></div>
+      <div><h3>X-Men</h3><ul>
+        <li><b>Patrick Stewart</b><span>Charles Xavier, o Professor X</span></li>
+        <li><b>Ian McKellen</b><span>Magneto</span></li>
+        <li><b>James Marsden</b><span>Scott Summers, o Ciclope</span></li>
+        <li><b>Alan Cumming</b><span>Kurt Wagner, o Noturno</span></li>
+        <li><b>Kelsey Grammer</b><span>Hank McCoy, o Fera</span></li>
+        <li><b>Rebecca Romijn</b><span>Mística</span></li>
+        <li><b>Channing Tatum</b><span>Remy LeBeau, o Gambit</span></li>
+      </ul></div>
+      <div><h3>Thunderbolts</h3><ul>
+        <li><b>Florence Pugh</b><span>Yelena Belova</span></li>
+        <li><b>Sebastian Stan</b><span>Bucky Barnes</span></li>
+        <li><b>David Harbour</b><span>Alexei Shostakov, o Guardião Vermelho</span></li>
+        <li><b>Wyatt Russell</b><span>John Walker</span></li>
+        <li><b>Hannah John-Kamen</b><span>Ava Starr, a Fantasma</span></li>
+        <li><b>Lewis Pullman</b><span>Bob, o Sentinela</span></li>
+      </ul></div>
+      <div><h3>Wakanda e Talokan</h3><ul>
+        <li><b>Letitia Wright</b><span>Shuri, a Pantera Negra</span></li>
+        <li><b>Winston Duke</b><span>M'Baku</span></li>
+        <li><b>Tenoch Huerta Mejía</b><span>Namor</span></li>
+      </ul></div>
+    </div>
+    <p class="note">Lista parcial: a Marvel já confirmou mais de 30 personagens no filme.</p>
+  </div>
+</section>
+
+<style>
+#antes{background:var(--bg2)}
+.shield{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:28px;align-items:start}
+.win{height:14px;border-radius:999px;background:var(--line);overflow:hidden;margin-top:6px}
+.win i{display:block;height:100%;width:0;background:var(--em);border-radius:999px}
+.wtxt{margin-top:10px;font-weight:700;color:var(--em)}
+.wlbl{display:flex;justify-content:space-between;gap:12px;color:var(--mute);font-size:13px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{padding:8px 14px;border-radius:999px;background:var(--plate);font-size:15px}
+.cl{margin-top:clamp(36px,5vw,56px)}
+.check{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 40px}
+.check label{display:flex;gap:14px;align-items:center;min-height:44px;cursor:pointer;padding:6px 0}
+.check input{appearance:none;flex:none;width:24px;height:24px;border-radius:6px;border:2px solid var(--mute);display:grid;place-content:center;margin:0;cursor:pointer}
+.check input::after{content:"";width:12px;height:7px;border-left:3px solid var(--bg);border-bottom:3px solid var(--bg);transform:rotate(-45deg) translate(1px,-1px);opacity:0}
+.check input:checked{background:var(--em);border-color:var(--em)}
+.check input:checked::after{opacity:1}
+.check input:checked + span{color:var(--mute);text-decoration:line-through}
+.count{color:var(--em);font-weight:700;margin-top:8px}
+@media(max-width:820px){.shield,.check{grid-template-columns:1fr}}
+</style>
+<section class="band" id="antes">
+  <div class="wrap">
+    <h2>94 horas de risco de spoiler entre a estreia e a minha sessão</h2>
+    <div class="shield">
+      <div>
+        <p class="lede" style="margin-top:0">As primeiras sessões começam na quarta à 0h01. Até sábado às 22:30, qualquer rede social pode estragar a surpresa.</p>
+        <div class="win" aria-hidden="true"><i id="wbar"></i></div>
+        <div class="wlbl"><span>Qua, 0h01</span><span>Sáb, 22:30</span></div>
+        <p class="wtxt" id="wtxt">A janela de spoilers abre na quarta, 16 de dezembro, à 0h01.</p>
+      </div>
+      <div>
+        <h3>Palavras para silenciar</h3>
+        <div class="chips" id="words"><span>Doomsday</span><span>Doutor Destino</span><span>Vingadores</span><span>Avengers</span><span>Doom</span><span>#AvengersDoomsday</span><span>spoiler Marvel</span></div>
+        <div class="row"><button type="button" id="copy-w">Copiar palavras</button><span class="status" id="st-w" role="status"></span></div>
+        <p class="note">Dá para silenciar palavras no X, no Instagram, no Threads e no TikTok.</p>
+      </div>
+    </div>
+    <div class="cl">
+      <h3>Checklist de sábado</h3>
+      <ul class="check" id="check">
+        <li><label><input type="checkbox" id="k1"><span>Ingresso salvo no celular</span></label></li>
+        <li><label><input type="checkbox" id="k2"><span>Cinema, sala e poltrona anotados no ingresso daqui</span></label></li>
+        <li><label><input type="checkbox" id="k3"><span>Palavras silenciadas nas redes</span></label></li>
+        <li><label><input type="checkbox" id="k4"><span>Volta pra casa combinada para depois de 1h30</span></label></li>
+        <li><label><input type="checkbox" id="k5"><span>Chegar uns 20 minutos antes</span></label></li>
+        <li><label><input type="checkbox" id="k6"><span>Banheiro antes de entrar: são 2h45</span></label></li>
+        <li><label><input type="checkbox" id="k7"><span>Celular carregado e no silencioso</span></label></li>
+        <li><label><input type="checkbox" id="k8"><span>Ficar até o fim dos créditos</span></label></li>
+      </ul>
+      <p class="count" id="kcount">0 de 8 prontos</p>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer p{max-width:70ch}
+</style>
+<footer class="band">
+  <div class="wrap">
+    <p>Página de fã, feita para uma sessão pessoal. Não é oficial e não tem vínculo com a Marvel Studios nem com a Disney. As capas da maratona são ilustrações feitas para esta página. Datas, elenco e lista conferidos em 14 de dezembro de 2026.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const T = new Date('2026-12-19T22:30:00-03:00').getTime();
+  const END = new Date('2026-12-20T01:35:00-03:00').getTime();
+  const W0 = new Date('2026-12-16T00:01:00-03:00').getTime();
+  const pad = n => String(n).padStart(2, '0');
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const hm = m => Math.floor(m / 60) + 'h' + pad(Math.round(m % 60));
+  const load = k => { try { return JSON.parse(localStorage.getItem(k)) } catch (e) { return null } };
+  const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch (e) {} };
+
+  const W = [
+    { id: 'xmen', t: 'X-Men: O Filme', y: 2000, k: 'Filme', min: 104, pri: 1,
+      w: 'Apresenta o Professor X de Patrick Stewart, o Magneto de Ian McKellen, o Ciclope de James Marsden e a Mística de Rebecca Romijn, todos de volta em Doomsday.',
+      s: 'Num mundo que teme e persegue os mutantes, Wolverine e a jovem Vampira vão parar na escola do Professor Xavier, bem quando Magneto põe em marcha um plano contra a humanidade.',
+      f: ['O filme abre em 1944, num campo de concentração, onde o menino Erik Lehnsherr descobre que controla metais. Décadas depois, o senador Robert Kelly defende uma lei que obriga mutantes a se registrarem. Marie, a Vampira, que absorve a energia e os poderes de quem toca, foge de casa e cruza com Logan, o Wolverine: garras de metal, cura acelerada e nenhuma lembrança do próprio passado. Os dois são atacados por Dentes-de-Sabre e salvos por Ciclope e Tempestade, que os levam para a escola de Xavier.',
+          'Magneto sequestra Kelly e o transforma em mutante com uma máquina de radiação; a mutação é instável e o senador morre. O plano real é ligar a máquina na Estátua da Liberdade durante uma cúpula de líderes mundiais, usando Vampira como fonte de energia. Mística sabota o Cérebro e deixa Xavier em coma. Na batalha final, Wolverine salva Vampira passando a ela o próprio fator de cura, e Ciclope derruba Magneto, que acaba preso numa cela de plástico. Mística, disfarçada, assume o lugar do senador, e Logan parte para o Canadá atrás de respostas sobre quem ele é.'] },
+    { id: 'x2', t: 'X-Men 2', y: 2003, k: 'Filme', min: 134, pri: 1,
+      w: 'Traz o Noturno de Alan Cumming, que também está em Doomsday, e mostra Xavier e Magneto obrigados a lutar do mesmo lado.',
+      s: 'Um ataque à Casa Branca por um mutante que se teletransporta dá ao coronel William Stryker a desculpa para invadir a escola de Xavier. Para sobreviver, X-Men e Magneto precisam se aliar.',
+      f: ['Kurt Wagner, o Noturno, invade a Casa Branca sob controle mental e quase mata o presidente. O coronel Stryker, ligado ao programa que cobriu o esqueleto de Wolverine com adamantium, usa o caso para atacar a mansão de Xavier: sequestra alunos e o próprio professor, enquanto Wolverine foge com Vampira, Homem de Gelo e Pyro. Mística tira Magneto da prisão, e os dois lados fazem uma trégua.',
+          'Na base de Stryker em Alkali Lake há uma cópia do Cérebro. Com a ajuda do filho, um mutante que cria ilusões, Stryker força Xavier a localizar e matar todos os mutantes do mundo. Magneto invade a máquina e inverte o alvo para matar todos os humanos; Noturno teletransporta Tempestade até Xavier, que é libertado a tempo. Pyro troca de lado e vai embora com Magneto. Quando a represa se rompe, Jean Grey sai do jato para segurar a água e erguer a nave com telecinese e some na enchente. No fim, os X-Men avisam o presidente que os mutantes não vão se esconder, e uma silhueta de fênix aparece sob o lago.'] },
+    { id: 'cap1', t: 'Capitão América: O Primeiro Vingador', y: 2011, k: 'Filme', min: 124, pri: 0,
+      w: 'Mostra quem é Steve Rogers, que Chris Evans volta a viver em Doomsday, e de onde vem o Tesseract.',
+      s: 'Em 1942, o franzino Steve Rogers é escolhido para um experimento secreto que o transforma em supersoldado e vai à guerra contra o Caveira Vermelha e a Hidra.',
+      f: ['Recusado pelo exército várias vezes, Steve é aceito pelo Dr. Abraham Erskine no programa do supersoldado. O soro funciona, mas um espião da Hidra mata Erskine logo depois, e a fórmula se perde com ele. Usado como garoto-propaganda, Steve só vira soldado de verdade quando resgata sozinho centenas de prisioneiros de uma base da Hidra, entre eles o melhor amigo, Bucky Barnes. Ganha o escudo de vibranium de Howard Stark, forma uma tropa e se aproxima da agente Peggy Carter.',
+          'Johann Schmidt, o Caveira Vermelha, usa o Tesseract para criar armas. Numa missão num trem, Bucky cai num abismo e é dado como morto. Steve invade o avião da Hidra carregado de bombas; o Caveira toca o Tesseract e é engolido por um clarão. Sem como pousar sem atingir Nova York, Steve derruba o avião no gelo do Ártico, falando com Peggy pelo rádio e marcando uma dança que não acontece. Ele acorda quase 70 anos depois, numa Nova York moderna, recebido por Nick Fury.'] },
+    { id: 'av1', t: 'Os Vingadores', y: 2012, k: 'Filme', min: 143, pri: 0,
+      w: 'É a Batalha de Nova York que os heróis revisitam em Ultimato e o ponto de partida do Loki da série.',
+      s: 'Loki rouba o Tesseract para abrir caminho a um exército alienígena, e Nick Fury precisa fazer Homem de Ferro, Capitão América, Thor, Hulk, Viúva Negra e Gavião Arqueiro trabalharem juntos.',
+      f: ['Loki chega à Terra pelo Tesseract com um cetro que controla mentes, domina o Gavião Arqueiro e o cientista Erik Selvig e foge com o cubo. Fury reúne a equipe no porta-aviões voador da S.H.I.E.L.D. Loki se deixa capturar de propósito: sabe que as brigas entre os heróis e um Hulk descontrolado podem destruí-los por dentro. A nave é atacada e o agente Coulson morre nas mãos de Loki, o que finalmente une o grupo.',
+          'No topo da Torre Stark, o Tesseract abre um portal e os Chitauri invadem Nova York. Os seis seguram a cidade até que Tony leva um míssil nuclear para dentro do portal e destrói a nave-mãe do outro lado, quase morrendo na volta. O Hulk derruba Loki, e Thor leva o irmão e o Tesseract para Asgard. Na cena pós-créditos aparece quem estava por trás de Loki: Thanos.'] },
+    { id: 'iw', t: 'Vingadores: Guerra Infinita', y: 2018, k: 'Filme', min: 149, pri: 0,
+      w: 'É o estalo de Thanos, o evento que Ultimato tenta desfazer.',
+      s: 'Thanos sai em busca das seis Joias do Infinito para apagar metade de toda a vida do universo, e os Vingadores, separados, se juntam aos Guardiões da Galáxia para detê-lo.',
+      f: ['Thanos já tem a Joia do Poder quando ataca a nave dos refugiados de Asgard: mata Loki e Heimdall, derrota o Hulk e leva a Joia do Espaço. Doutor Estranho, Homem de Ferro e Homem-Aranha vão parar em Titã, o planeta natal de Thanos, junto com parte dos Guardiões. Thor vai com Rocket e Groot forjar um machado capaz de matá-lo. Thanos pega a Joia da Realidade e sacrifica Gamora, a filha adotiva, em Vormir para conseguir a Joia da Alma.',
+          'Em Titã, os heróis quase arrancam a manopla, mas o Senhor das Estrelas perde o controle ao saber de Gamora. Estranho, que viu mais de 14 milhões de futuros e só um em que eles vencem, entrega a Joia do Tempo para salvar Tony. Em Wakanda, os heróis defendem o Visão, que carrega a Joia da Mente; Wanda destrói a joia e o Visão junto, mas Thanos volta o tempo e a arranca. Thor crava o machado no peito de Thanos, que ainda consegue estalar os dedos. Metade da vida desaparece, incluindo Homem-Aranha, Bucky, Pantera Negra, Wanda e Estranho, e Thanos vai descansar num planeta isolado.'] },
+    { id: 'eg', t: 'Vingadores: Ultimato', y: 2019, k: 'Filme', min: 181, pri: 1,
+      w: 'Fecha a primeira grande era da Marvel e deixa as pontas que levam ao multiverso: o Loki que foge com o Tesseract e o escudo que passa para Sam Wilson.',
+      s: 'Cinco anos depois do estalo, os Vingadores que sobraram encontram uma chance de trazer de volta todo mundo que desapareceu, e ela passa por viajar no tempo.',
+      f: ['Os sobreviventes acham Thanos, mas ele já destruiu as joias, e Thor o mata. Cinco anos depois, Scott Lang escapa do Reino Quântico, onde para ele só se passaram horas, e isso vira a chave para viajar no tempo. A equipe se divide para buscar as joias no passado: Nova York em 2012, Asgard em 2013, Morag e Vormir em 2014. Natasha se sacrifica em Vormir pela Joia da Alma. Em 2012, um tropeço deixa o Loki daquela época fugir com o Tesseract, e é desse Loki que a série trata.',
+          'O Hulk usa a nova manopla e traz de volta todos os que sumiram. Só que o Thanos de 2014 descobriu o plano e ataca o presente com o seu exército. Na batalha final, os heróis que voltaram chegam por portais. Tony pega as joias, estala os dedos e elimina Thanos e o exército, mas morre pelo esforço. Steve devolve as joias aos lugares de origem e fica no passado para viver com Peggy; já idoso, entrega o escudo a Sam Wilson. Thor deixa Nova Asgard com Valquíria e parte com os Guardiões.'] },
+    { id: 'loki', t: 'Loki, temporadas 1 e 2', y: '2021–2023', k: 'Série', min: 585, pri: 1, ep: '12 episódios',
+      w: 'É a série que explica variantes, a Linha do Tempo Sagrada e por que existe um multiverso. A própria Marvel a aponta como preparação essencial.',
+      s: 'O Loki que fugiu com o Tesseract em 2012 é preso pela Autoridade de Variância Temporal, a AVT, que vigia a linha do tempo, e o agente Mobius o põe para caçar uma versão de si mesmo que vem atacando a organização.',
+      f: ['Primeira temporada. A AVT apaga, ou poda, qualquer desvio da linha do tempo oficial. Loki ajuda Mobius a rastrear Sylvie, uma variante dele que quer derrubar a organização. Os dois ficam presos juntos, se aproximam e descobrem que os agentes da AVT são variantes com a memória apagada e que os Guardiões do Tempo, que mandariam em tudo, são bonecos. Loki é podado e cai no Vazio, um depósito no fim dos tempos cheio de outras versões dele. Sylvie e ele chegam à Cidadela no Fim do Tempo e encontram Aquele que Permanece, criador da AVT, que mantém uma linha única para evitar uma guerra entre versões de si mesmo. Sylvie o mata, e a linha do tempo se ramifica em incontáveis universos.',
+          'Segunda temporada. Loki passa a saltar no tempo sem controle. Com Mobius e o técnico Ouroboros, tenta salvar o Tear Temporal, a máquina que processa as linhas do tempo e não aguenta tantas ramificações. As tentativas falham, e as linhas começam a morrer. Ao aprender a controlar os saltos, Loki entende a única saída: destrói o Tear e passa a segurar sozinho, com magia, todas as linhas do tempo, sentado num trono no fim dos tempos. Elas formam uma árvore, e a AVT passa a proteger o multiverso inteiro.'] },
+    { id: 'sc', t: 'Shang-Chi e a Lenda dos Dez Anéis', y: 2021, k: 'Filme', min: 132, pri: 0,
+      w: 'Shang-Chi, de Simu Liu, está em Doomsday, e os Dez Anéis terminam o filme emitindo um sinal que ninguém sabe explicar.',
+      s: 'Shaun leva uma vida tranquila como manobrista em San Francisco até que o pai, líder milenar da organização dos Dez Anéis, manda buscá-lo de volta.',
+      f: ['Xu Wenwu ganhou vida longa e poder com dez anéis misteriosos e construiu um império ao longo de mil anos. Ele os deixou de lado ao se casar com Ying Li, guardiã do vilarejo mágico de Ta Lo, mas voltou a usá-los depois que ela foi morta e criou o filho, Shang-Chi, como assassino. Aos 14 anos, o garoto fugiu para os Estados Unidos. Agora o pai manda homens tomarem o pingente que era da mãe; Shang-Chi e a amiga Katy vão a Macau, onde reencontram a irmã, Xialing.',
+          'Wenwu captura os três e revela o plano: ele ouve a voz da esposa vindo de Ta Lo e quer derrubar o portão que, acredita, a mantém presa. Em Ta Lo, a tia explica que a voz é a isca de uma criatura sugadora de almas trancada ali. Na batalha, o portão cede. Wenwu percebe o engano, passa os anéis ao filho e morre; Shang-Chi, com a ajuda de um dragão protetor, destrói a criatura. Nas cenas pós-créditos, Wong, Bruce Banner e Carol Danvers analisam os anéis, que emitem um sinal de origem desconhecida, e Xialing assume o comando dos Dez Anéis.'] },
+    { id: 'nwh', t: 'Homem-Aranha: Sem Volta para Casa', y: 2021, k: 'Filme', min: 148, pri: 0,
+      w: 'Mostra o que acontece quando as barreiras do multiverso cedem: vilões e heróis de outros universos atravessam para o nosso.',
+      s: 'Com a identidade revelada ao mundo, Peter Parker pede ao Doutor Estranho um feitiço para que todos esqueçam quem é o Homem-Aranha, e o feitiço dá errado.',
+      f: ['Mysterio revelou ao mundo que Peter Parker é o Homem-Aranha. Quando ele, MJ e Ned perdem a vaga na faculdade por causa disso, Peter pede ajuda ao Doutor Estranho. No meio do feitiço, Peter muda o pedido várias vezes, e o encanto se rompe, puxando de outros universos gente que sabe quem ele é: Doutor Octopus, Duende Verde, Electro, Homem-Areia e Lagarto. Estranho quer mandá-los de volta, mesmo sabendo que vários morrem lá; Peter decide tentar curá-los.',
+          'O Duende Verde toma o controle de Norman Osborn, trai o grupo e fere Tia May, que morre lembrando a Peter que grandes poderes trazem grandes responsabilidades. Ned abre portais e encontra os Peter Parker de dois outros universos, vividos por Tobey Maguire e Andrew Garfield. Os três curam os vilões numa batalha na Estátua da Liberdade. Com o multiverso rachando, Peter pede a Estranho que todos esqueçam que Peter Parker existe. Funciona: nem MJ nem Ned se lembram dele, e Peter recomeça sozinho.'] },
+    { id: 'wf', t: 'Pantera Negra: Wakanda para Sempre', y: 2022, k: 'Filme', min: 161, pri: 0,
+      w: 'Apresenta Shuri como nova Pantera Negra e Namor, rei de Talokan, os dois no elenco de Doomsday.',
+      s: 'Depois da morte do rei T’Challa, Wakanda precisa proteger o vibranium das potências mundiais e encara uma ameaça nova: Namor, rei de uma civilização submarina.',
+      f: ['T’Challa morre de uma doença que a irmã, Shuri, não consegue curar. Um ano depois, a rainha Ramonda resiste à pressão de outros países pelo vibranium. Uma máquina americana detecta vibranium no fundo do Atlântico, e o povo de Talokan, uma civilização submarina de raízes maias, ataca a expedição. Namor, rei de Talokan, exige que Wakanda entregue a cientista que criou o detector: Riri Williams, uma estudante do MIT.',
+          'Shuri e Okoye encontram Riri primeiro, mas Shuri e a garota são capturadas e levadas a Talokan. O resgate provoca a guerra: Namor ataca Wakanda, e Ramonda morre salvando Riri. Shuri recria em laboratório a erva em forma de coração e se torna a nova Pantera Negra. Na batalha no mar, ela vence Namor, mas poupa a vida dele em troca de paz entre os dois povos. Na cena pós-créditos, Nakia apresenta a Shuri o filho de T’Challa, criado em segredo no Haiti.'] },
+    { id: 'mom', t: 'Doutor Estranho no Multiverso da Loucura', y: 2022, k: 'Filme', min: 126, pri: 1,
+      w: 'Explica as incursões, colisões entre universos que devem pesar em Doomsday, e mostra uma versão do Professor X de Patrick Stewart.',
+      s: 'Doutor Estranho protege America Chavez, uma garota que salta entre universos sem controlar o poder, de uma ameaça que ele não esperava: Wanda, a Feiticeira Escarlate.',
+      f: ['America é perseguida por criaturas que querem o poder dela. Estranho pede ajuda a Wanda e descobre que é ela quem está por trás: corrompida pelo Darkhold, um livro de magia proibida, Wanda quer chegar a um universo onde seus filhos, Billy e Tommy, existem de verdade. Ela ataca Kamar-Taj, e Estranho e America fogem para a Terra-838.',
+          'Lá, os Illuminati, grupo com uma versão de Reed Richards e outra do Professor X de Patrick Stewart, prendem Estranho: o Estranho daquele mundo usou o Darkhold e provocou uma incursão, a colisão de dois universos que destrói os dois. Wanda passa a controlar a sua versão da Terra-838 e mata os Illuminati. Estranho usa magia sombria para comandar o corpo de uma versão morta de si mesmo, e America aprende a usar o poder e leva Wanda até o universo dos filhos, que têm medo dela. Arrependida, Wanda destrói todas as cópias do Darkhold e parece morrer junto. Na cena pós-créditos, Estranho, agora com um terceiro olho, é chamado por Clea para consertar uma incursão que ele mesmo causou.'] },
+    { id: 'dw', t: 'Deadpool & Wolverine', y: 2024, k: 'Filme', min: 128, pri: 0,
+      w: 'Mostra o Vazio e os heróis esquecidos dos filmes da Fox e apresenta o Gambit de Channing Tatum, que está em Doomsday.',
+      s: 'A AVT avisa Wade Wilson que o universo dele vai acabar. Para salvá-lo, ele precisa de uma variante de Wolverine, e a que encontra é considerada a pior de todas.',
+      f: ['Aposentado depois de ser recusado pelos Vingadores, Wade é levado pela AVT. O agente Paradox explica que o universo de Wade começou a morrer depois da morte de Logan, o ser que o sustentava, e quer acelerar o fim com uma máquina. Wade sai pelo multiverso atrás de um Wolverine substituto e volta com um Logan que falhou com os próprios X-Men. Paradox manda os dois para o Vazio, o depósito de tudo o que é podado do tempo.',
+          'O Vazio é dominado por Cassandra Nova, irmã gêmea do Professor X. Lá vivem heróis esquecidos: Elektra, Blade, X-23, Gambit e o Tocha Humana vivido por Chris Evans, que Cassandra mata. Ela segue a dupla de volta à AVT e toma a máquina para destruir universos à vontade. Wade e Logan seguram a máquina com o próprio corpo, aguentando a energia graças ao fator de cura, e Cassandra é derrotada. A AVT prende Paradox e estabiliza o universo de Wade, onde Logan decide ficar.'] },
+    { id: 'bnw', t: 'Capitão América: Admirável Mundo Novo', y: 2025, k: 'Filme', min: 118, pri: 0,
+      w: 'Sam Wilson assume de vez como Capitão América e termina decidido a reconstruir os Vingadores.',
+      s: 'Agora Capitão América, Sam Wilson se vê no meio de um incidente internacional e de uma conspiração que envolve o novo presidente dos Estados Unidos, Thaddeus Ross.',
+      f: ['Ross, recém-eleito, tenta um acordo mundial pelo adamantium encontrado na Ilha Celestial, o corpo gigante que surgiu no Oceano Índico. Num evento na Casa Branca, Isaiah Bradley, um antigo supersoldado, tenta atirar no presidente sem saber por quê. Sam e o novo Falcão, Joaquin Torres, descobrem que ele foi controlado por Samuel Sterns, um cientista que ganhou uma inteligência fora do comum e ficou anos preso por ordem de Ross.',
+          'Sterns manipula pilotos para provocar um confronto naval entre Japão e Estados Unidos perto da ilha, e Sam e Joaquin evitam a guerra. Depois, Sterns revela que vinha dando a Ross remédios com radiação gama: sob estresse, o presidente vira o Hulk Vermelho e destrói parte de Washington. Sam consegue acalmá-lo, e Ross aceita ir para a prisão, onde reencontra a filha, Betty. Na cena pós-créditos, Sterns avisa Sam que outras Terras virão atrás da nossa, e Sam decide montar uma nova equipe de Vingadores.'] },
+    { id: 'tb', t: 'Thunderbolts*', y: 2025, k: 'Filme', min: 127, pri: 1,
+      w: 'Monta os Novos Vingadores de Yelena, Bucky e Bob e termina com a nave do Quarteto Fantástico chegando à nossa Terra.',
+      s: 'Yelena Belova, John Walker e outros agentes descartáveis caem numa armadilha armada pela mesma pessoa que os contratou e precisam aprender a trabalhar juntos.',
+      f: ['Yelena, ainda abalada pela morte da irmã, Natasha, faz serviços sujos para Valentina Allegra de Fontaine, diretora da CIA que está prestes a sofrer impeachment por causa de um programa secreto de experimentos humanos. Valentina manda Yelena, John Walker, Fantasma e Treinadora para o mesmo cofre, para que se matem e apaguem as provas. Treinadora morre logo; os outros fogem com Bob, um homem confuso que sobreviveu ao experimento, com a ajuda de Bucky, agora deputado, e do Guardião Vermelho.',
+          'Valentina ativa Bob como Sentinela, um ser de poder quase divino, mas o lado sombrio dele, o Vazio, cobre Nova York de escuridão e prende as pessoas nas piores lembranças. Yelena entra no Vazio de propósito, o grupo vai atrás e, juntos, tiram Bob da escuridão sem lutar contra ele. Encurralada, Valentina apresenta a equipe à imprensa como os Novos Vingadores, e é isso que o asterisco do título escondia. Na cena pós-créditos, 14 meses depois, Sam reclama do uso do nome, e uma nave de outra dimensão, a do Quarteto Fantástico, entra na órbita da Terra.'] },
+    { id: 'ff', t: 'Quarteto Fantástico: Primeiros Passos', y: 2025, k: 'Filme', min: 114, pri: 1,
+      w: 'Apresenta o Quarteto de Pedro Pascal, Vanessa Kirby, Joseph Quinn e Ebon Moss-Bachrach e termina com a primeira aparição do Doutor Destino.',
+      s: 'Numa Terra com visual retrofuturista dos anos 1960, o Quarteto Fantástico se prepara para a chegada do primeiro filho de Reed e Sue quando a Surfista Prateada anuncia que o planeta vai ser devorado por Galactus.',
+      f: ['Quatro anos depois do voo espacial que lhes deu poderes, Reed, Sue, Johnny e Ben são celebridades na Terra-828, e Sue está grávida. Shalla-Bal, a Surfista Prateada, avisa que Galactus vem consumir a Terra. A equipe viaja até ele e ouve uma proposta: poupar o planeta em troca do bebê, que Galactus vê como herdeiro do próprio poder. Eles recusam e fogem, e Sue dá à luz Franklin no espaço.',
+          'De volta, a opinião pública se divide, e Reed monta um teletransportador gigante para mandar Galactus para longe, usando Franklin como isca. Johnny convence Shalla-Bal a mudar de lado. Quando Galactus quase escapa do portal, Johnny tenta se sacrificar, mas Shalla-Bal toma o lugar dele e empurra Galactus para longe. Sue gasta toda a força para ajudar e morre, mas Franklin a traz de volta à vida. Na cena no meio dos créditos, quatro anos depois, Sue lê para Franklin e, quando se vira, há uma figura de capa ao lado do menino: Doutor Destino.'] }
+  ];
+
+  const motifs = [
+    (x, y, a) => `repeating-radial-gradient(circle at ${x}% ${y}%,#1f6544 0 5px,#0b2219 5px 15px)`,
+    (x, y, a) => `repeating-linear-gradient(${a}deg,#154a33 0 9px,#0a1f16 9px 22px)`,
+    (x, y, a) => `radial-gradient(circle,rgba(70,224,143,.4) 0 2px,transparent 3px) 0 0/18px 18px,linear-gradient(${a}deg,#1d5e3f,#06150e)`,
+    (x, y, a) => `repeating-conic-gradient(from ${a}deg at ${x}% ${y}%,#1a5a3d 0 8deg,#0a1f16 8deg 16deg)`,
+    (x, y, a) => `linear-gradient(${a}deg,transparent 0 47%,rgba(158,170,166,.45) 47% 50%,transparent 50%),repeating-linear-gradient(90deg,#123a29 0 3px,#0a1f16 3px 13px)`
+  ];
+  const motif = i => motifs[i % motifs.length]((i * 37) % 80 + 10, (i * 53) % 60 + 15, (i * 47) % 180);
+  const meta = w => w.k + ', ' + w.y + ', ' + (w.ep ? w.ep + ', cerca de ' : '') + hm(w.min);
+
+  const seenArr = load('dd-seen-v1');
+  const seen = new Set(Array.isArray(seenArr) ? seenArr : []);
+  let filter = 'all';
+  let cur = 0;
+
+  $('grid').innerHTML = W.map((w, i) => `
+    <article class="cv" id="cv-${w.id}">
+      <button type="button" class="cover" data-i="${i}" style="background:${motif(i)}" aria-label="Ver sinopse de ${esc(w.t)}">
+        <span class="ctop"><span>${esc(w.k)}</span>${w.pri ? '<span class="pri">Prioridade</span>' : ''}</span>
+        <span><span class="ct">${esc(w.t)}</span><span class="cyr">${esc(w.y)}</span></span>
+      </button>
+      <div class="cbar"><span>${hm(w.min)}</span><button type="button" class="sb" data-i="${i}" aria-pressed="false">Já vi</button></div>
+    </article>`).join('');
+
+  function paintSeen() {
+    W.forEach((w, i) => {
+      const card = $('cv-' + w.id);
+      const on = seen.has(w.id);
+      card.classList.toggle('seen', on);
+      const b = card.querySelector('.sb');
+      b.setAttribute('aria-pressed', on);
+      b.textContent = on ? 'Visto' : 'Já vi';
+      let m = card.querySelector('.seenmark');
+      if (on && !m) { m = document.createElement('span'); m.className = 'seenmark'; m.textContent = 'Visto'; card.querySelector('.cover').appendChild(m); }
+      if (!on && m) m.remove();
+      card.hidden = (filter === 'pri' && !w.pri) || (filter === 'open' && on);
+    });
+    save('dd-seen-v1', [...seen]);
+    stats();
+    if ($('dlg').open) fillSeenBtn();
+  }
+
+  function stats() {
+    const total = W.reduce((a, w) => a + w.min, 0);
+    const done = W.filter(w => seen.has(w.id)).reduce((a, w) => a + w.min, 0);
+    const left = total - done;
+    const leftPri = W.filter(w => w.pri && !seen.has(w.id)).reduce((a, w) => a + w.min, 0);
+    $('m-seen').textContent = seen.size + ' de ' + W.length;
+    $('m-left').textContent = hm(left);
+    const hrs = (T - Date.now()) / 36e5;
+    if (hrs <= 0) { $('m-rate').textContent = '0h00'; $('m-tip').textContent = 'A sessão já começou. Agora é com o filme.'; return; }
+    const days = Math.max(hrs / 24, 1 / 24);
+    $('m-rate').textContent = left ? hm(left / days) : '0h00';
+    if (!left) $('m-tip').textContent = 'Maratona completa. Você chega no sábado sabendo de tudo.';
+    else if (leftPri) $('m-tip').textContent = 'Se não der para ver tudo, foque nos marcados como prioridade: ainda faltam ' + hm(leftPri) + ' deles, ou ' + hm(leftPri / days) + ' por dia.';
+    else $('m-tip').textContent = 'Os títulos de prioridade estão vistos. O resto é bônus.';
+  }
+
+  function fillSeenBtn() {
+    const on = seen.has(W[cur].id);
+    $('d-seen').setAttribute('aria-pressed', on);
+    $('d-seen').textContent = on ? 'Visto' : 'Já vi';
+  }
+
+  function show(i) {
+    cur = (i + W.length) % W.length;
+    const w = W[cur];
+    $('d-h').style.background = motif(cur);
+    $('d-t').textContent = w.t;
+    $('d-m').textContent = meta(w) + (w.pri ? ', prioridade' : '');
+    $('d-w').textContent = w.w;
+    $('d-s').textContent = w.s;
+    $('d-f').innerHTML = w.f.map(p => '<p>' + esc(p) + '</p>').join('');
+    $('d-d').open = false;
+    fillSeenBtn();
+    const dlg = $('dlg');
+    if (!dlg.open) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); }
+    dlg.scrollTop = 0;
+  }
+
+  $('grid').addEventListener('click', e => {
+    const c = e.target.closest('.cover');
+    if (c) { show(+c.dataset.i); return; }
+    const b = e.target.closest('.sb');
+    if (b) { const id = W[+b.dataset.i].id; seen.has(id) ? seen.delete(id) : seen.add(id); paintSeen(); }
+  });
+  const closeDlg = () => { const d = $('dlg'); if (d.close) d.close(); else d.removeAttribute('open'); };
+  $('d-x').addEventListener('click', closeDlg);
+  $('dlg').addEventListener('click', e => { if (e.target === $('dlg')) closeDlg(); });
+  $('dlg').addEventListener('keydown', e => {
+    if (e.target.closest('summary')) return;
+    if (e.key === 'ArrowRight') show(cur + 1);
+    if (e.key === 'ArrowLeft') show(cur - 1);
+  });
+  $('d-prev').addEventListener('click', () => show(cur - 1));
+  $('d-next').addEventListener('click', () => show(cur + 1));
+  $('d-seen').addEventListener('click', () => { const id = W[cur].id; seen.has(id) ? seen.delete(id) : seen.add(id); paintSeen(); });
+
+  const fb = { all: $('f-all'), pri: $('f-pri'), open: $('f-open') };
+  for (const [k, b] of Object.entries(fb)) {
+    b.addEventListener('click', () => { filter = k; for (const [k2, b2] of Object.entries(fb)) b2.setAttribute('aria-pressed', k2 === k); paintSeen(); });
+  }
+  paintSeen();
+
+  const steps = [...document.querySelectorAll('#steps li')];
+  let shown = '';
+  let lastStats = 0;
+  function tick() {
+    const now = Date.now();
+    const r = T - now;
+    if (r > 0) {
+      const s = Math.floor(r / 1000);
+      $('cd').textContent = pad(Math.floor(s / 86400));
+      $('ch').textContent = pad(Math.floor(s / 3600) % 24);
+      $('cm').textContent = pad(Math.floor(s / 60) % 60);
+      $('cs').textContent = pad(s % 60);
+    } else {
+      const msg = now < END ? 'Começou. Bom filme!' : 'Sessão concluída. Spoilers liberados.';
+      if (shown !== msg) {
+        shown = msg;
+        $('clock').hidden = true;
+        $('cap').textContent = now < END ? 'Sábado, 22:30' : 'Missão cumprida';
+        let m = document.querySelector('.done-msg');
+        if (!m) { m = document.createElement('p'); m.className = 'done-msg'; $('screen').insertBefore(m, $('when')); }
+        m.textContent = msg;
+      }
+    }
+
+    let pct = 0, txt;
+    if (now < W0) {
+      const h = Math.ceil((W0 - now) / 36e5);
+      const d = Math.floor(h / 24), hh = h % 24;
+      txt = 'A janela de spoilers abre em ' + (d ? d + (d > 1 ? ' dias' : ' dia') + (hh ? ' e ' : '') : '') + (hh ? hh + (hh > 1 ? ' horas' : ' hora') : '') + '.';
+    } else if (now < T) {
+      pct = (now - W0) / (T - W0) * 100;
+      const h = Math.ceil((T - now) / 36e5);
+      txt = 'Janela aberta: faltam ' + h + (h > 1 ? ' horas' : ' hora') + ' de cuidado até a sessão.';
+    } else {
+      pct = 100;
+      txt = 'Janela fechada. Agora é só comentar o filme.';
+    }
+    $('wbar').style.width = pct.toFixed(1) + '%';
+    $('wtxt').textContent = txt;
+
+    let nextSet = false;
+    for (const li of steps) {
+      const t = new Date(li.dataset.t).getTime();
+      const done = now >= t;
+      li.classList.toggle('done', done);
+      const isNext = !done && !nextSet;
+      li.classList.toggle('next', isNext);
+      if (isNext) nextSet = true;
+    }
+    if (now - lastStats > 60000) { lastStats = now; stats(); }
+  }
+  tick();
+  setInterval(tick, 1000);
+
+  const fields = { cine: 'f-cine', sala: 'f-sala', seat: 'f-seat', fmt: 'f-fmt' };
+  const tk = load('dd-ticket-v1') || {};
+  function inviteText() {
+    const c = $('f-cine').value.trim(), s = $('f-sala').value.trim(), f = $('f-fmt').value.trim();
+    let t = 'Bora ver Vingadores: Doutor Destino? Minha sessão é sábado, 19/12, às 22:30';
+    if (c) t += ' no ' + c;
+    if (s) t += ', sala ' + s;
+    if (f) t += ' (' + f + ')';
+    return t + '.';
+  }
+  for (const [k, id] of Object.entries(fields)) {
+    const el = $(id);
+    if (typeof tk[k] === 'string') el.value = tk[k];
+    el.addEventListener('input', () => { tk[k] = el.value; save('dd-ticket-v1', tk); $('invite').textContent = inviteText(); });
+  }
+  $('invite').textContent = inviteText();
+
+  async function copy(text, st) {
+    try { await navigator.clipboard.writeText(text); st.textContent = 'Copiado.'; }
+    catch (e) { st.textContent = 'Não deu para copiar aqui. Selecione o texto e copie à mão.'; }
+  }
+  $('copy-inv').addEventListener('click', () => copy(inviteText(), $('st-inv')));
+  $('copy-w').addEventListener('click', () => copy([...$('words').children].map(s => s.textContent).join(', '), $('st-w')));
+
+  const boxes = [...document.querySelectorAll('#check input')];
+  const ck = load('dd-check-v1');
+  const done = Array.isArray(ck) ? ck : [];
+  function count() { $('kcount').textContent = boxes.filter(b => b.checked).length + ' de ' + boxes.length + ' prontos'; }
+  for (const b of boxes) {
+    b.checked = done.includes(b.id);
+    b.addEventListener('change', () => { save('dd-check-v1', boxes.filter(x => x.checked).map(x => x.id)); count(); });
+  }
+  count();
+}
+</script>
+</body>
+</html>
